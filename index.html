@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salah Ahamed - Mobile AI Engineer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">SA<span class="teal-dot">.</span></div>
+            <div class="social-links">
+                <a href="https://github.com/Salah-Ahamed" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/salah-ahamed/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="name">Salah Ahamed</h1>
+                <h2 class="title">Mobile AI <span class="teal-text">Engineer</span></h2>
+                <p class="bio">Bridging the gap between beautiful Flutter UIs and heavy On-Device AI. Specializing in Isolates, ONNX, and Python.</p>
+                
+                <div class="tech-stack">
+                    <span class="tech-pill"><i class="fa-brands fa-flutter"></i> Flutter</span>
+                    <span class="tech-pill"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="tech-pill"><i class="fa-solid fa-microchip"></i> ONNX</span>
+                    <span class="tech-pill"><i class="fa-solid fa-mobile-screen"></i> On-Device AI</span>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="https://www.linkedin.com/in/salah-ahamed/" target="_blank" class="btn btn-secondary">Let's Connect</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h3 class="section-title">Latest <span class="teal-text">Builds</span></h3>
+            <p class="section-subtitle">Dynamically fetched from my GitHub</p>
+            
+            <div id="projects-grid" class="projects-grid">
+                <!-- Data injected by JS -->
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading projects...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Salah Ahamed. Built with <span class="teal-text">♥</span> and code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
