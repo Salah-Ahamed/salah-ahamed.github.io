@@ -1,0 +1,13 @@
+[
+  {
+    "id": "the-context-loom",
+    "title": "The Context Loom",
+    "subtitle": "On-Device AI Journaling",
+    "description": "A Flutter app that weaves your thoughts into structured insights using on-device AI. Features timeline streams, neural constellation maps, insight gems, and a fully offline neural engine powered by ONNX and Gemini.",
+    "tech": ["Flutter", "ONNX", "On-Device AI", "Gemini"],
+    "github": "https://github.com/Salah-Ahamed/The-Context-Loom",
+    "imageFolder": "the-context-loom",
+    "images": ["1.png", "2.png", "3.png", "4.png", "5.png", "6.png", "7.png", "8.png", "9.png", "10.png", "11.png", "12.png"],
+    "color": "#0d9488"
+  }
+]

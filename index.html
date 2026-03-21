@@ -3,38 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salah Ahamed - Mobile AI Engineer</title>
+    <title>Salah Ahamed — Mobile AI Engineer</title>
+    <meta name="description" content="Portfolio of Salah Ahamed — Mobile AI Engineer specializing in Flutter, On-Device AI, ONNX, and Python.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Ambient Background -->
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
     <div class="blob blob-3"></div>
 
-    <nav>
+    <!-- Navigation -->
+    <nav id="navbar">
         <div class="nav-content">
-            <div class="logo">SA<span class="teal-dot">.</span></div>
-            <div class="social-links">
-                <a href="https://github.com/Salah-Ahamed" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/salah-ahamed/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="logo">SA<span class="accent-dot">.</span></a>
+            <div class="nav-links">
+                <a href="#featured" class="nav-link">Projects</a>
+                <a href="#github-repos" class="nav-link">Repos</a>
+                <div class="social-links">
+                    <a href="https://github.com/Salah-Ahamed" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/salah-ahamed/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
             </div>
         </div>
     </nav>
 
     <main>
+        <!-- Hero -->
         <section class="hero">
-            <div class="hero-content">
+            <div class="hero-content anim-target">
                 <p class="greeting">Hi, I'm</p>
                 <h1 class="name">Salah Ahamed</h1>
                 <h2 class="title">Mobile AI <span class="teal-text">Engineer</span></h2>
                 <p class="bio">Bridging the gap between beautiful Flutter UIs and heavy On-Device AI. Specializing in Isolates, ONNX, and Python.</p>
-                
+
                 <div class="tech-stack">
                     <span class="tech-pill"><i class="fa-brands fa-flutter"></i> Flutter</span>
                     <span class="tech-pill"><i class="fa-brands fa-python"></i> Python</span>
@@ -43,28 +52,74 @@
                 </div>
 
                 <div class="cta-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#featured" class="btn btn-primary">View My Work</a>
                     <a href="https://www.linkedin.com/in/salah-ahamed/" target="_blank" class="btn btn-secondary">Let's Connect</a>
                 </div>
             </div>
         </section>
 
-        <section id="projects" class="projects-section">
-            <h3 class="section-title">Latest <span class="teal-text">Builds</span></h3>
-            <p class="section-subtitle">Dynamically fetched from my GitHub</p>
-            
-            <div id="projects-grid" class="projects-grid">
-                <!-- Data injected by JS -->
+        <!-- Featured Projects (data-driven from projects.json) -->
+        <section id="featured" class="section featured-section">
+            <div class="section-header anim-target">
+                <h3 class="section-title">Featured <span class="teal-text">Builds</span></h3>
+                <p class="section-subtitle">Handcrafted projects with screenshots & details</p>
+            </div>
+            <div id="featured-grid" class="featured-grid">
+                <!-- Rendered by JS from projects.json -->
                 <div class="loading-state">
                     <div class="spinner"></div>
                     <p>Loading projects...</p>
                 </div>
             </div>
         </section>
+
+        <!-- GitHub Repos (auto-fetched from API) -->
+        <section id="github-repos" class="section repos-section">
+            <div class="section-header anim-target">
+                <h3 class="section-title">Open Source <span class="teal-text">Repos</span></h3>
+                <p class="section-subtitle">Dynamically fetched from GitHub</p>
+            </div>
+            <div id="repos-grid" class="repos-grid">
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading repos...</p>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <!-- Lightbox Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal" aria-hidden="true">
+        <div class="gallery-backdrop"></div>
+        <div class="gallery-container">
+            <div class="gallery-header">
+                <div class="gallery-title-area">
+                    <h4 id="gallery-title" class="gallery-title"></h4>
+                    <p id="gallery-counter" class="gallery-counter"></p>
+                </div>
+                <button id="gallery-close" class="gallery-close" aria-label="Close gallery">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="gallery-body">
+                <button id="gallery-prev" class="gallery-nav gallery-prev-btn" aria-label="Previous image">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="gallery-image-wrapper">
+                    <img id="gallery-image" class="gallery-image" src="" alt="Project screenshot" loading="lazy">
+                </div>
+                <button id="gallery-next" class="gallery-nav gallery-next-btn" aria-label="Next image">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+            <div id="gallery-dots" class="gallery-dots"></div>
+            <div id="gallery-thumbnails" class="gallery-thumbnails"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
     <footer>
-        <p>&copy; <span id="year"></span> Salah Ahamed. Built with <span class="teal-text">♥</span> and code.</p>
+        <p>&copy; <span id="year"></span> Salah Ahamed. Built with <span class="teal-text">&hearts;</span> and code.</p>
     </footer>
 
     <script src="script.js"></script>
