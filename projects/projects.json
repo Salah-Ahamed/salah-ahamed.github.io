@@ -1,5 +1,15 @@
 [
   {
+    "id": "linkhaven",
+    "title": "LinkHaven",
+    "subtitle": "Smart Link Manager",
+    "description": "A Flutter-based bookmark and link management app with rich previews, collections, cloud sync, and a premium tier. Features pinned links, full-text search, collection-based organization, and a polished dark UI with Supabase-backed authentication.",
+    "tech": ["Flutter", "Supabase", "Cloud Sync", "Material 3"],
+    "imageFolder": "linkhaven",
+    "images": ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp", "7.webp", "8.webp", "9.webp", "10.webp", "11.webp"],
+    "color": "#d97706"
+  },
+  {
     "id": "the-context-loom",
     "title": "The Context Loom",
     "subtitle": "On-Device AI Journaling",
